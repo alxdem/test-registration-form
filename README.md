@@ -1,11 +1,15 @@
-# Тестовое задание
+# Test task
 
-## Задача
+## Task description
 
-Сделать экран авторизации. Предусмотреть все вариации ошибок с API (сделать моки используя React-Query).
+Create a login screen. Provide for all possible API error scenarios (mock them using React-Query).
 
-Макет: [Figma](https://www.figma.com/design/TUs0yc4YQtkpMhHvawK5iG/Test?node-id=0-1&p=f&t=iKnEvLyFy0SinHXC-0)
+Layout: [Figma](https://www.figma.com/design/TUs0yc4YQtkpMhHvawK5iG/Test?node-id=0-1&p=f&t=iKnEvLyFy0SinHXC-0)
 
-## Основное
+## Base
 
-- node 20.19
+- node 20.19;
+
+## Scenarios
+
+- Succeed sms-code: 123456;

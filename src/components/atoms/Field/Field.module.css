@@ -1,0 +1,32 @@
+.field {
+    position: relative;
+    display: block;
+}
+
+.field.disabled {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.icon {
+    opacity: 0.45;
+    position: absolute;
+    left: 11px;
+    top: 21px;
+    width: 16px;
+    height: 16px;
+    transform: translateY(-50%);
+}
+
+.children {
+    width: 100%;
+}
+
+.error {
+    color: var(--color-error);
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1;
+    margin-top: 10px;
+}

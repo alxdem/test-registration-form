@@ -1,0 +1,33 @@
+.input {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    height: 40px;
+    font-size: 14px;
+    line-height: 1;
+    box-sizing: border-box;
+    padding: 2px 11px 0;
+    color: var(--text-color);
+    box-shadow: none;
+    font-family: var(--ff-primary), sans-serif;
+    transition:
+        border-color var(--easing) var(--timing),
+        box-shadow var(--easing) var(--timing);
+}
+
+.input.isIcon {
+    padding-left: 34px;
+}
+
+.input.isError {
+    border-color: var(--color-error);
+}
+
+.input::placeholder {
+    color: var(--placeholder-color);
+}
+
+.input:focus-visible {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: var(--focus-shadow);
+}

@@ -1,0 +1,48 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inputs {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    overflow: hidden;
+}
+
+.input {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    height: 60px;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    line-height: 1;
+    min-width: 52px;
+    box-sizing: border-box;
+    padding: 2px 11px 0;
+    color: var(--text-color);
+    box-shadow: none;
+    font-family: var(--ff-primary), sans-serif;
+    transition:
+        border-color var(--easing) var(--timing),
+        box-shadow var(--easing) var(--timing);
+}
+
+.input.isError {
+    border-color: var(--color-error);
+}
+
+.input:focus-visible {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: var(--focus-shadow);
+}
+
+.message {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}

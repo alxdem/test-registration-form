@@ -1,0 +1,23 @@
+.registration {
+    --padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: var(--color-white);
+    border-radius: 6px;
+    padding: var(--padding);
+    width: 440px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.header {
+    padding-top: 20px;
+}
+
+.buttonBack {
+    position: absolute;
+    left: var(--padding);
+    top: var(--padding);
+}

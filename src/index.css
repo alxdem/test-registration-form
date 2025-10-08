@@ -1,4 +1,43 @@
+@font-face {
+  font-family: 'SF Pro';
+  src: url('./assets/fonts/SFProDisplay-Semibold.woff2') format('woff2'),
+  url('./assets/fonts/SFProDisplay-Semibold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF Pro';
+  src: url('./assets/fonts/SFProDisplay-Regular.woff2') format('woff2'),
+  url('./assets/fonts/SFProDisplay-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
+  --ff-primary: 'SF Pro', system-ui, Helvetica, Arial, sans-serif;
+
+  --color-white: rgba(255, 255, 255, 1);
+  --color-primary: rgba(22, 119, 255, 1);
+  --color-error: rgba(255, 77, 79, 1);
+
+  --color-bg: rgba(245, 245, 245, 1);
+  --border-color: rgba(217, 217, 217, 1);
+  --placeholder-color: rgba(0, 0, 0, 0.25);
+  --shadow-color: rgba(5, 145, 255, 0.1);
+
+  --text-color: rgba(0, 0, 0, 0.88);
+
+  --button-bg-color-disabled: rgba(0, 0, 0, 0.04);
+  --button-color-disabled: rgba(0, 0, 0, 0.25);
+
+  --focus-shadow: 0 0 0 2px var(--shadow-color);
+
+  --easing: ease-out;
+  --timing: 0.2s;
+
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
@@ -10,4 +49,6 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  font-family: var(--ff-primary), sans-serif;
+  background-color: var(--color-bg);
 }
